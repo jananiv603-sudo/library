@@ -1,0 +1,164 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    background: #e8d5b5;
+    color: #493323;
+    padding: 30px;
+}
+
+/* Main heading */
+
+h1 {
+    background: #553923;
+    color: #f4dfb5;
+    padding: 25px;
+    border: 3px solid #a77b45;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    text-align: center;
+    box-shadow: 0 5px 12px #9a7955;
+}
+
+h1 small {
+    font-size: 15px;
+    font-weight: normal;
+}
+
+/* Book counter */
+
+.book-count {
+    background: #c49a61;
+    color: #fff8e8;
+    padding: 12px;
+    width: 220px;
+    margin: 20px auto;
+    border-radius: 6px;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* Links */
+
+a {
+    display: inline-block;
+    background: #785334;
+    color: #fff4dc;
+    padding: 9px 15px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin: 10px;
+}
+
+a:hover {
+    background: #a77b45;
+}
+
+/* Search and input forms */
+
+form {
+    background: #f5e9d2;
+    width: 350px;
+    margin: 20px auto;
+    padding: 20px;
+    border: 1px solid #b38b59;
+    border-radius: 8px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #b89b73;
+    border-radius: 4px;
+    background: #fffaf0;
+    font-family: Georgia, serif;
+}
+
+button {
+    background: #765032;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #a77b45;
+}
+
+/* Search bar */
+
+.search-form {
+    width: 450px;
+    max-width: 100%;
+    display: flex;
+    gap: 8px;
+    box-shadow: none;
+}
+
+.search-form input {
+    flex: 1;
+    min-width: 0;
+}
+
+.search-form button {
+    white-space: nowrap;
+}
+
+/* Books table */
+
+table {
+    width: 75%;
+    max-width: 850px;
+    margin: 25px auto;
+    border-collapse: collapse;
+    background: #f5e9d2;
+    border: 2px solid #795537;
+    box-shadow: 0 5px 15px #b49a79;
+}
+
+th {
+    background: #60432c;
+    color: #f5e3bd;
+    padding: 12px;
+    font-size: 15px;
+}
+
+td {
+    padding: 9px;
+    border: 1px solid #d3bd99;
+    font-size: 14px;
+    text-align: center;
+}
+
+tr:nth-child(even) {
+    background: #eaddc2;
+}
+
+tr:hover {
+    background: #d9c29b;
+}
+
+/* Mobile layout */
+
+@media (max-width: 700px) {
+    body {
+        padding: 12px;
+    }
+
+    table {
+        width: 100%;
+        font-size: 12px;
+    }
+
+    th, td {
+        padding: 6px;
+        font-size: 12px;
+    }
+}
