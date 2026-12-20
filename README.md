@@ -46,28 +46,27 @@ Library-Management-System/
     ├── edit-book.webp
     └── search-book.webp
 ```
-
 ## Screenshots
 
 ### 1. Library Management System - Home Page
 
-![Library Home](screenshots/library-home.webp)
+[![Library Home](screenshots/library-home.jpeg)](screenshots/library-home.jpeg)
 
 ### 2. Book Records
 
-![Book Records](screenshots/book-records.webp)
+[![Book Records](screenshots/book-records.jpeg)](screenshots/book-records.jpeg)
 
 ### 3. Add New Book
 
-![Add New Book](screenshots/add-book.webp)
+[![Add New Book](screenshots/add-book.jpeg)](screenshots/add-book.jpeg)
 
 ### 4. Edit Book Details
 
-![Edit Book Details](screenshots/edit-book.webp)
+[![Edit Book Details](screenshots/edit-book.jpeg)](screenshots/edit-book.jpeg)
 
 ### 5. Search Books
 
-![Search Books](screenshots/search-book.webp)
+[![Search Books](screenshots/search-book.jpeg)](screenshots/search-book.jpeg)
 
 ## How to Run
 
