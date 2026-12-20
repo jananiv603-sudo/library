@@ -50,23 +50,23 @@ Library-Management-System/
 
 ### 1. Library Management System - Home Page
 
-[![Library Home](screenshots/library-home.jpeg)](screenshots/library-home.jpeg)
+[📸 View Login / Library Home Screenshot](screenshots/library-home.jpeg)
 
 ### 2. Book Records
 
-[![Book Records](screenshots/book-records.jpeg)](screenshots/book-records.jpeg)
+[📸 View Book Records Screenshot](screenshots/book-records.jpeg)
 
 ### 3. Add New Book
 
-[![Add New Book](screenshots/add-book.jpeg)](screenshots/add-book.jpeg)
+[📸 View Add New Book Screenshot](screenshots/add-book.jpeg)
 
 ### 4. Edit Book Details
 
-[![Edit Book Details](screenshots/edit-book.jpeg)](screenshots/edit-book.jpeg)
+[📸 View Edit Book Details Screenshot](screenshots/edit-book.jpeg)
 
 ### 5. Search Books
 
-[![Search Books](screenshots/search-book.jpeg)](screenshots/search-book.jpeg)
+[📸 View Search Books Screenshot](screenshots/search-book.jpeg)
 
 ## How to Run
 
